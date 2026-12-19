@@ -1,0 +1,7 @@
+#BlueJ class context
+#Thu Nov 12 00:26:15 GMT+07:00 2026
+comment0.target=Iterator
+comment1.target=boolean hasNext()
+comment2.target=java.lang.Object next()
+comment3.target=void reset()
+numComments=4

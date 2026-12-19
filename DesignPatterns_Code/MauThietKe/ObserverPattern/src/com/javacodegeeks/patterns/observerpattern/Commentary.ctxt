@@ -1,0 +1,6 @@
+#BlueJ class context
+#Tue Nov 03 07:40:23 GMT+07:00 2026
+comment0.target=Commentary
+comment1.params=desc
+comment1.target=void setDesc(java.lang.String)
+numComments=2

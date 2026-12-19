@@ -1,0 +1,9 @@
+#BlueJ class context
+#Tue Nov 03 07:40:23 GMT+07:00 2026
+comment0.target=CommentaryObjectObservable
+comment1.params=subjectDetails
+comment1.target=CommentaryObjectObservable(java.lang.String)
+comment2.params=desc
+comment2.target=void setDesc(java.lang.String)
+comment3.target=java.lang.String subjectDetails()
+numComments=4

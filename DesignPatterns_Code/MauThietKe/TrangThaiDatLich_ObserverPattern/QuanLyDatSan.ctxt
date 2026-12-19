@@ -1,0 +1,12 @@
+#BlueJ class context
+#Wed Nov 11 22:42:49 GMT+07:00 2026
+comment0.target=QuanLyDatSan
+comment1.params=observer
+comment1.target=void dangKy(NguoiNhanThongBao)
+comment2.params=observer
+comment2.target=void huyDangKy(NguoiNhanThongBao)
+comment3.params=thongBao
+comment3.target=void thongBaoTienTrinh(java.lang.String)
+comment4.params=tenSan
+comment4.target=void huySan(java.lang.String)
+numComments=5

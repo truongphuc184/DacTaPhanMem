@@ -1,0 +1,11 @@
+#BlueJ class context
+#Tue Nov 03 07:40:23 GMT+07:00 2026
+comment0.target=SMSUsersObserver
+comment1.params=observable userInfo
+comment1.target=SMSUsersObserver(java.util.Observable, java.lang.String)
+comment2.target=void subscribe()
+comment3.target=void unSubscribe()
+comment4.params=o arg
+comment4.target=void update(java.util.Observable, java.lang.Object)
+comment5.target=void display()
+numComments=6

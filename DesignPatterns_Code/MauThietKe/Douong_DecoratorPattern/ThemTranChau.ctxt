@@ -1,0 +1,8 @@
+#BlueJ class context
+#Wed Nov 11 23:59:46 GMT+07:00 2026
+comment0.target=ThemTranChau
+comment1.params=doUong
+comment1.target=ThemTranChau(DoUong)
+comment2.target=java.lang.String getMoTa()
+comment3.target=double tinhGia()
+numComments=4

@@ -1,0 +1,10 @@
+#BlueJ class context
+#Thu Nov 12 00:37:21 GMT+07:00 2026
+comment0.target=DoUong
+comment1.params=ten gia
+comment1.target=DoUong(java.lang.String, double)
+comment2.target=java.lang.String getTen()
+comment3.target=double getGia()
+comment4.params=visitor
+comment4.target=void accept(KhachTham)
+numComments=5

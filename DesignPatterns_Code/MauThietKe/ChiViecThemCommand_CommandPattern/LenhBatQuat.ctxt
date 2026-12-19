@@ -1,0 +1,7 @@
+#BlueJ class context
+#Wed Nov 11 23:09:14 GMT+07:00 2026
+comment0.target=LenhBatQuat
+comment1.params=quat
+comment1.target=LenhBatQuat(Quat)
+comment2.target=void execute()
+numComments=3

@@ -1,0 +1,8 @@
+#BlueJ class context
+#Thu Nov 12 00:37:21 GMT+07:00 2026
+comment0.target=KhachTham
+comment1.params=monAn
+comment1.target=void thamMonAn(MonAn)
+comment2.params=doUong
+comment2.target=void thamDoUong(DoUong)
+numComments=3

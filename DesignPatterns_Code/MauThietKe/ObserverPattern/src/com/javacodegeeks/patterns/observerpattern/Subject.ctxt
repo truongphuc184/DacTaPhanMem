@@ -1,0 +1,10 @@
+#BlueJ class context
+#Tue Nov 03 07:40:23 GMT+07:00 2026
+comment0.target=Subject
+comment1.params=observer
+comment1.target=void subscribeObserver(Observer)
+comment2.params=observer
+comment2.target=void unSubscribeObserver(Observer)
+comment3.target=void notifyObservers()
+comment4.target=java.lang.String subjectDetails()
+numComments=5

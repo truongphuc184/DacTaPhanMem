@@ -1,0 +1,10 @@
+#BlueJ class context
+#Thu Nov 12 00:32:22 GMT+07:00 2026
+comment0.target=TaiXe
+comment1.params=trungTam ten
+comment1.target=TaiXe(ShopeeFoodMediator, java.lang.String)
+comment2.params=thongBao
+comment2.target=void gui(java.lang.String)
+comment3.params=thongBao
+comment3.target=void nhan(java.lang.String)
+numComments=4

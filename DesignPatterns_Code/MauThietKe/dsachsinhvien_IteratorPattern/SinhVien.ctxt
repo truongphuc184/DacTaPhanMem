@@ -1,0 +1,7 @@
+#BlueJ class context
+#Thu Nov 12 00:26:15 GMT+07:00 2026
+comment0.target=SinhVien
+comment1.params=maSV hoTen lop diemTB
+comment1.target=SinhVien(java.lang.String, java.lang.String, java.lang.String, double)
+comment2.target=java.lang.String toString()
+numComments=3

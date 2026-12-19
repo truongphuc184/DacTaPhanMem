@@ -1,0 +1,8 @@
+#BlueJ class context
+#Tue Nov 10 08:40:15 GMT+07:00 2026
+comment0.target=Valve
+comment1.params=mediator
+comment1.target=void setMediator(com.javacodegeeks.patterns.mediatorpattern.MachineMediator)
+comment2.target=void open()
+comment3.target=void closed()
+numComments=4

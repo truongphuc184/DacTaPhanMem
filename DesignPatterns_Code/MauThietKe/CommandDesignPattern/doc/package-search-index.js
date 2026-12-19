@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"src.com.javacodegeeks.patterns.commandpattern"}];updateSearchResults();

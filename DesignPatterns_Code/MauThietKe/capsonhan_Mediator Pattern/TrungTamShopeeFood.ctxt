@@ -1,0 +1,12 @@
+#BlueJ class context
+#Thu Nov 12 00:32:22 GMT+07:00 2026
+comment0.target=TrungTamShopeeFood
+comment1.params=khachHang
+comment1.target=void setKhachHang(KhachHang)
+comment2.params=nhaHang
+comment2.target=void setNhaHang(NhaHang)
+comment3.params=taiXe
+comment3.target=void setTaiXe(TaiXe)
+comment4.params=thongBao nguoiGui
+comment4.target=void guiThongBao(java.lang.String, ThanhVien)
+numComments=5

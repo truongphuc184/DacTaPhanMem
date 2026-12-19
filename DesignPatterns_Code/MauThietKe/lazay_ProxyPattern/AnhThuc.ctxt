@@ -1,0 +1,8 @@
+#BlueJ class context
+#Thu Nov 12 00:05:38 GMT+07:00 2026
+comment0.target=AnhThuc
+comment1.params=tenFile
+comment1.target=AnhThuc(java.lang.String)
+comment2.target=void taiAnhTuDia()
+comment3.target=void hienThi()
+numComments=4

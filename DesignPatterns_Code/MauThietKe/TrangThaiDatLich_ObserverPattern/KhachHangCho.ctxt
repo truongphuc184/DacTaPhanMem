@@ -1,0 +1,8 @@
+#BlueJ class context
+#Wed Nov 11 22:42:49 GMT+07:00 2026
+comment0.target=KhachHangCho
+comment1.params=tenKhachHang
+comment1.target=KhachHangCho(java.lang.String)
+comment2.params=thongBao
+comment2.target=void capNhat(java.lang.String)
+numComments=3

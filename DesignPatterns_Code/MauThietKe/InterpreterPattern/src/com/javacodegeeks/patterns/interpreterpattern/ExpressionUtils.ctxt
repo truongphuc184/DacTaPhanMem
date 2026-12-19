@@ -1,0 +1,8 @@
+#BlueJ class context
+#Tue Nov 10 07:53:12 GMT+07:00 2026
+comment0.target=ExpressionUtils
+comment1.params=s
+comment1.target=boolean isOperator(java.lang.String)
+comment2.params=s left right
+comment2.target=Expression getOperator(java.lang.String, Expression, Expression)
+numComments=3

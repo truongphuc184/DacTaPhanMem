@@ -1,0 +1,10 @@
+#BlueJ class context
+#Wed Nov 11 22:48:40 GMT+07:00 2026
+comment0.target=CauHinhHeThong
+comment1.target=CauHinhHeThong()
+comment2.target=CauHinhHeThong getInstance()
+comment3.target=java.lang.String getTenSanBong()
+comment4.target=double getTyLeDatCoc()
+comment5.params=tyLeDatCoc
+comment5.target=void setTyLeDatCoc(double)
+numComments=6
